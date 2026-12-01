@@ -25,7 +25,7 @@
 
 I’m **Krishna Mishra**, a Computer Science undergraduate at **MIT Academy of Engineering**. I build across AI and full-stack development, with a particular interest in turning complex ideas into useful, thoughtful products.
 
-**Pune, India** · **MITAOE, 2025–2029** · **8.40 / 10.0 CGPA**
+**Pune, India** · **MITAOE, 2025–2029** · **8.40 / 10.0 CGPA (FY) **
 
 <table>
   <tr>
